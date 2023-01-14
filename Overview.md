@@ -1,2 +1,2 @@
 # CMB lensing constraints on late-time growth of structures
-Observations of the Cosmic Microwave Background (CMB) lensing power spectrum allow us to probe the growth of structures in the observable Universe.  
+The Cosmic Microwave Background (CMB) lensing power spectrum allows us to probe the growth of non-linear structures in the observable Universe. 
