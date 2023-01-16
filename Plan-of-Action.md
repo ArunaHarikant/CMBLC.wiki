@@ -11,6 +11,6 @@ _The goal of our present project is to investigate the non-linear perturbations 
 ### The power spectrum of the lensing potential
 1. The power spectrum of lensing potential when the cosmological parameters are varied: https://github.com/ArunaHarikant/CMBLC/blob/main/Power_spectrum_cosmological_parameters_variation.png
 
-2. The power spectrum of lensing potential when the cosmological parameters are constrained:
+2. The power spectrum of lensing potential when the cosmological parameters with function: https://github.com/ArunaHarikant/CMBLC/blob/main/Power_Spectrum_with_function.png
 
 3. The power spectrum of lensing potential at different redshifts as a two-point function:
