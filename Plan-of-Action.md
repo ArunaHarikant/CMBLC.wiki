@@ -1,7 +1,7 @@
 ### Project Goal
 
 To address the following questions...
-1. How does the power spectrum of the lensing potential change when the cosmological parameters are constrained or varied?
+1. How does the power spectrum of the lensing potential change when the cosmological parameters are constrained?
 
 2. How does the power spectrum of the lensing potential at different redshifts as a two-point function? 
 
