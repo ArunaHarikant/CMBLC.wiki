@@ -9,7 +9,7 @@ To address the following questions...
 
 _The goal of our present project is to investigate the non-linear perturbations at late times_
 ### The power spectrum of the lensing potential
-1. The power spectrum of lensing potential when the cosmological parameters are varied: 
+1. The power spectrum of lensing potential when the cosmological parameters are varied: https://github.com/ArunaHarikant/CMBLC/blob/main/Power_spectrum_cosmological_parameters_variation.png
 
 2. The power spectrum of lensing potential when the cosmological parameters are constrained:
 
