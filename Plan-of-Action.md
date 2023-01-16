@@ -3,7 +3,7 @@
 To address the following questions...
 1. How does the power spectrum of the lensing potential change when the cosmological parameters are constrained or varied?
 
-2. How does the power spectrum of the lensing potential at different redshifts varies when plotted as a two-point function? 
+2. How does the power spectrum of the lensing potential at different redshifts as a two-point function? 
 
 
 
